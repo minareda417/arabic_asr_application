@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+gradio
+transformers
+python-multipart
+soundfile
+peft
+--extra-index-url https://pytorch.org
+torch==2.9.0
+torchaudio==2.9.0
